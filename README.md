@@ -1,20 +1,49 @@
-<h1 align="center">Hi 👋, I'm Abhinav MT</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhiz637&label=Profile%20views&color=0e75b6&style=flat" alt="abhiz637" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abhiz637" alt="abhiz637" /></a> </p>
+# Hi, I'm YOUR_NAME 👋
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Full Stack Developer 💻
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+Hello and welcome to my GitHub profile!
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abhiz637&show_icons=true&locale=en&layout=compact" alt="abhiz637" /></p>
+I'm a passionate developer interested in building web applications
+and learning new technologies.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abhiz637&show_icons=true&locale=en" alt="abhiz637" /></p>
+- 🌍 I'm based in India
+- 💻 I'm learning HTML, CSS, JavaScript and React
+- 🚀 Working on new web development projects
+- 🤝 I'm interested in collaborating on projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abhiz637&" alt="abhiz637" /></p>
+## 🌐 Connect with me
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+## 🛠️ Skills
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
+
+## 📈 Contribution Graph
+
+![Contribution Graph](https://ghchart.rshah.org/YOUR_USERNAME)
+
+---
+⭐ Thanks for visiting my profile!
