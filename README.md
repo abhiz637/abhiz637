@@ -29,19 +29,19 @@ and learning new technologies.
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhiz637&show_icons=true&theme=dark)
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com?user=abhiz637&theme=dark)
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhiz637&layout=compact&theme=dark)
 
 ## 📈 Contribution Graph
 
-![Contribution Graph](https://ghchart.rshah.org/YOUR_USERNAME)
+![Contribution Graph](https://ghchart.rshah.org/abhiz637)
 
 ---
 ⭐ Thanks for visiting my profile!
